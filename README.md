@@ -1,20 +1,30 @@
-# 个人项目站（轻量模板）
+# FreeYJQ.github.io
 
-**是否需要个人站？** 初期不是必须，但值得做一个轻量版：
+YaoJQ 的个人作品集站点，主线是 **把大模型接进真实业务**：Agent 工程化、RAG 评测、SSE 流式交互与可验证交付。
 
-- GitHub Profile README 是必做（别人点进你主页第一眼看到）；
-- 独立站点是加分项，不是决定项；
-- 这个模板零依赖、纯静态，可直接部署到 GitHub Pages / Gitee Pages。
+在线访问：https://FreeYJQ.github.io/
 
-## 发布步骤
+## 站点内容
 
-1. 本目录已配置为 `FreeYJQ` 的静态站点。
-2. 代码推送到仓库 `FreeYJQ/FreeYJQ.github.io` 的 `main` 分支。
-3. 在 GitHub → Settings → Pages → 选择 main 分支根目录。
-4. 访问 `https://FreeYJQ.github.io/`。
+- **起点**：2021 年宁波市“甬上乐业”大学生职业分析大赛一等奖项目《Lucy-AI》，完整获奖视频已获受访者授权公开。
+- **原创作品**：`sse-stream-kit`、`rag-eval-kit`、`agent-context-kit`，均可从 GitHub 公开验证。
+- **能力地图**：Agent / Context、RAG / Eval、Streaming / Frontend、Delivery / FDE。
+- **公开简历**：`assets/YaoJQ-Public-CV.pdf`，已去除手机号、内部项目与背调口径。
 
-## 内容原则
+## 本地预览
 
-- 只放**原创可公开仓库**，不放公司项目截图与业务数据；
-- 每个项目一段话：解决什么问题、用了什么技术、可验证证据（测试/Demo/文档）；
-- 不放真实手机号、邮箱、住址、内网 IP；邮箱用仓库公开的联系方式即可。
+```bash
+python -m http.server 8000 --directory .
+```
+
+然后访问 `http://localhost:8000/`。
+
+## 发布方式
+
+站点由 GitHub Pages 从 `main` 分支根目录自动构建，推送后等待 Pages build 完成即可。
+
+## 隐私与定位
+
+- 本站是**可验证求职作品集**，不宣称社区影响力或大规模生产采用。
+- 证书已脱敏队友与指导老师姓名；简历公开版不含手机号和内部项目细节。
+- 不公开公司/甲方代码、内网地址、密钥或未脱敏业务数据。
