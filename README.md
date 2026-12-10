@@ -1,6 +1,6 @@
 # FreeYJQ.github.io
 
-YaoJQ 的个人作品集站点，主线是 **把大模型接进真实业务**：Agent 工程化、RAG 评测、SSE 流式交互与可验证交付。
+YaoJQ 的个人作品集站点，主线是 **把大模型接进真实业务**：Agent 工程化、RAG 评测、SSE 流式交互与 FDE / 项目交付。
 
 在线访问：https://FreeYJQ.github.io/
 

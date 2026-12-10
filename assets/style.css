@@ -272,6 +272,11 @@ main { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; paddin
 .about-links a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; color: #bae6fd; font-size: 13px; transition: transform .2s ease, background .2s ease, border-color .2s ease; }
 .about-links a:hover { transform: translateY(-2px); background: rgba(56,189,248,.12); border-color: var(--line-strong); }
 
+.about-grid { display: grid; grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr); gap: 24px; align-items: start; }
+.portrait-card { width: 260px; max-width: 100%; margin: 0 auto; padding: 10px; border: 1px solid var(--line); border-radius: 24px; background: var(--card-strong); box-shadow: var(--shadow); }
+.portrait-card img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.portrait-card figcaption { margin-top: 10px; color: var(--faint); font-size: 12px; text-align: center; }
+
 .footer { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--faint); font-size: 12px; }
 .footer a { color: #bae6fd; }
 
@@ -283,6 +288,7 @@ main { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; paddin
   .hero { grid-template-columns: 1fr; gap: 42px; padding-top: 48px; }
   .hero-panel { max-width: 620px; }
   .origin-grid { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
   .certificate-card { max-width: 560px; }
   .nav { display: none; }
 }
