@@ -8,10 +8,10 @@
 
 ## 发布步骤
 
-1. 把 `index.html` 里的 `YOUR_GITHUB_ID` 替换成你的 GitHub 用户名。
-2. 把本目录推到仓库 `YOUR_GITHUB_ID.github.io`。
+1. 本目录已配置为 `FreeYJQ` 的静态站点。
+2. 代码推送到仓库 `FreeYJQ/FreeYJQ.github.io` 的 `main` 分支。
 3. 在 GitHub → Settings → Pages → 选择 main 分支根目录。
-4. 访问 `https://YOUR_GITHUB_ID.github.io/`。
+4. 访问 `https://FreeYJQ.github.io/`。
 
 ## 内容原则
 
