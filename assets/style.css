@@ -12,7 +12,8 @@ h2 { font-size: 22px; border-left: 4px solid #38bdf8; padding-left: 12px; }
 .origin-grid figure { margin: 0; background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 12px; }
 .origin-grid figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .origin-grid figcaption { color: #64748b; font-size: 12px; margin-top: 8px; }
-.origin-grid figure.poster { margin-top: 18px; padding: 0; border: none; background: transparent; }
+.origin-grid figure.video { margin-top: 18px; padding: 0; border: none; background: transparent; }
+.origin-grid video { display: block; width: 100%; height: auto; border-radius: 8px; background: #020617; }
 article { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 18px; }
 article h3 { margin-top: 0; color: #e2e8f0; }
 article a { color: #38bdf8; text-decoration: none; }
