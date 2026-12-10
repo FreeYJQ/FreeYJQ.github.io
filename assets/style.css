@@ -8,6 +8,11 @@ nav a { margin-right: 18px; color: #7dd3fc; text-decoration: none; }
 section { margin-top: 46px; }
 h2 { font-size: 22px; border-left: 4px solid #38bdf8; padding-left: 12px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.origin-grid { display: grid; grid-template-columns: minmax(260px, 1fr) minmax(260px, 1.2fr); gap: 22px; align-items: start; }
+.origin-grid figure { margin: 0; background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 12px; }
+.origin-grid figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.origin-grid figcaption { color: #64748b; font-size: 12px; margin-top: 8px; }
+.origin-grid figure.poster { margin-top: 18px; padding: 0; border: none; background: transparent; }
 article { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 18px; }
 article h3 { margin-top: 0; color: #e2e8f0; }
 article a { color: #38bdf8; text-decoration: none; }
