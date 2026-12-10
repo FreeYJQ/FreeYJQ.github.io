@@ -3,34 +3,88 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>yjq · AI 应用全栈作品集</title>
+<meta name="theme-color" content="#070b18" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="description" content="YaoJQ — AI 应用开发工程师，聚焦 Agent、RAG、SSE 流式交互与工程化交付。" />
+<title>YaoJQ · AI Application Engineer</title>
 <link rel="stylesheet" href="assets/style.css" />
+<script src="assets/main.js" defer></script>
 </head>
 <body>
-<main class="wrap">
-  <header>
-    <h1>yjq</h1>
-    <p class="lead">AI 应用全栈开发 · 2 年+ · 杭州</p>
-    <p>专注把大模型与算法服务接进真实业务流程：Agent 编排、RAG 检索、SSE 流式交互与可验证的工程化。</p>
-    <nav>
-      <a href="#origin">起点</a>
-      <a href="#projects">项目</a>
-      <a href="#skills">能力</a>
-      <a href="#notes">说明</a>
-    </nav>
-  </header>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="aurora aurora-a" aria-hidden="true"></div>
+<div class="aurora aurora-b" aria-hidden="true"></div>
 
-  <section id="origin">
-    <h2>起点：一次关于 AI 职业的分析</h2>
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="回到顶部">
+    <span class="brand-mark">YJ</span>
+    <span class="brand-name">YaoJQ</span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    <a href="#origin">起点</a>
+    <a href="#projects">项目</a>
+    <a href="#stack">能力</a>
+    <a href="#about">关于</a>
+  </nav>
+  <a class="topbar-cta" href="mailto:2945253298@qq.com">联系我 <span aria-hidden="true">↗</span></a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy reveal">
+      <div class="status"><span class="dot" aria-hidden="true"></span> Open to work · 1 个月内到岗</div>
+      <p class="eyebrow">AI APPLICATION ENGINEER / FDE</p>
+      <h1 class="hero-title">把大模型<br /><span>接进真实业务</span></h1>
+      <p class="hero-handle">姚建群 · <span>@FreeYJQ</span> · 杭州</p>
+      <p class="hero-desc">专注 Agent 编排、RAG 检索与评测、SSE 流式交互和全栈交付。相信 AI 应用的壁垒不在“调 API”，而在可验证、可降级、可交接的工程闭环。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">查看开源项目 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="https://github.com/FreeYJQ" target="_blank" rel="noopener">GitHub 主页 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="stats" aria-label="关键数据">
+        <div class="stat"><strong>3+</strong><span>年开发经验</span></div>
+        <div class="stat"><strong>3</strong><span>原创开源仓库</span></div>
+        <div class="stat"><strong>一等奖</strong><span>市级职业分析大赛</span></div>
+      </div>
+    </div>
+
+    <div class="hero-panel reveal tilt">
+      <div class="terminal">
+        <div class="terminal-head">
+          <span class="win-dot red"></span><span class="win-dot yellow"></span><span class="win-dot green"></span>
+          <code>~/freeyjq/profile</code>
+        </div>
+        <pre><code><span class="c-key">const</span> focus = {
+  agent: <span class="c-str">"ReAct / context engineering"</span>,
+  rag: <span class="c-str">"Recall@k / MRR / nDCG"</span>,
+  stream: <span class="c-str">"SSE / Last-Event-ID"</span>,
+  stack: <span class="c-str">"Vue3 / FastAPI / Spring Boot"</span>
+}</code></pre>
+      </div>
+      <div class="panel-note">
+        <span class="pill">Currently</span>
+        <p>AI 应用全栈开发 · 浙江大学滨江研究院孵化企业</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="origin" class="section">
+    <div class="section-head reveal">
+      <span class="section-index">01</span>
+      <div>
+        <p class="eyebrow">ORIGIN STORY</p>
+        <h2>起点：一次关于 AI 职业的分析</h2>
+      </div>
+    </div>
     <div class="origin-grid">
-      <figure>
+      <figure class="certificate-card reveal tilt">
         <img src="assets/award-certificate-public.jpg" alt="宁波市“甬上乐业”大学生职业分析大赛一等奖证书（已脱敏）" />
         <figcaption>2021 · 宁波市“甬上乐业”大学生职业分析大赛一等奖 · 项目《Lucy-AI》</figcaption>
       </figure>
-      <div>
+      <div class="origin-copy reveal">
         <p>大二时，我和团队选择了当时少有人系统分析的“AI 算法工程师”方向，完成了一支职业规划分析视频《Lucy-AI》，最终拿到市级一等奖。那是我第一次认真拆解 AI 岗位的能力模型：算法基础、工程落地、业务理解，以及把复杂问题讲清楚的表达能力。</p>
         <p>后来我从前端进入研发，再逐步转向 AI 应用层：把大模型和算法服务接进真实业务流程，做 Agent 编排、RAG 检索、SSE 流式交互和评测。回头看，这次比赛是我进入 AI 行业的起点——先理解岗位需要什么，再把自己训练成岗位需要的人。</p>
-        <figure class="video">
+        <figure class="video-card reveal tilt">
           <video controls poster="assets/award-video-poster.jpg" preload="metadata">
             <source src="assets/ai-career-analysis.mp4" type="video/mp4" />
             你的浏览器不支持 HTML5 视频，<a href="assets/ai-career-analysis.mp4">点击下载观看</a>。
@@ -41,40 +95,95 @@
     </div>
   </section>
 
-  <section id="projects">
-    <h2>原创开源项目</h2>
-    <div class="grid">
-      <article>
+  <section id="projects" class="section">
+    <div class="section-head reveal">
+      <span class="section-index">02</span>
+      <div>
+        <p class="eyebrow">FEATURED OPEN SOURCE</p>
+        <h2>原创开源项目</h2>
+      </div>
+    </div>
+    <div class="project-grid">
+      <article class="project-card reveal tilt">
+        <div class="card-top"><span class="project-num">01</span><span class="card-arrow" aria-hidden="true">↗</span></div>
         <h3>sse-stream-kit</h3>
-        <p>FastAPI 事件总线 + Vue 3 Composable，支持 Last-Event-ID 回放、分帧解析与中断传播。含 Demo 页、单测与部署文档。</p>
-        <p class="tags">Python · FastAPI · SSE · Vue3</p>
-        <a href="https://github.com/FreeYJQ/sse-stream-kit">查看仓库 →</a>
+        <p>FastAPI 事件总线 + Vue 3 Composable，支持 Last-Event-ID 回放、分帧解析与中断传播。含可运行 Demo、单测与部署文档。</p>
+        <div class="tags"><span>FastAPI</span><span>SSE</span><span>Vue 3</span></div>
+        <a class="card-link" href="https://github.com/FreeYJQ/sse-stream-kit" target="_blank" rel="noopener">查看仓库 <span aria-hidden="true">→</span></a>
       </article>
-      <article>
+      <article class="project-card reveal tilt">
+        <div class="card-top"><span class="project-num">02</span><span class="card-arrow" aria-hidden="true">↗</span></div>
         <h3>rag-eval-kit</h3>
-        <p>轻量 RAG 评测工具包：Recall@k / MRR / nDCG / 引用检查，配套 12 条合成问答与 Markdown 报告。</p>
-        <p class="tags">Python · RAG · Evaluation</p>
-        <a href="https://github.com/FreeYJQ/rag-eval-kit">查看仓库 →</a>
+        <p>轻量 RAG 评测工具包：Recall@k、Precision@k、MRR、nDCG 与引用检查，配套 12 条合成问答和 Markdown 报告。</p>
+        <div class="tags"><span>Python</span><span>RAG</span><span>Evaluation</span></div>
+        <a class="card-link" href="https://github.com/FreeYJQ/rag-eval-kit" target="_blank" rel="noopener">查看仓库 <span aria-hidden="true">→</span></a>
       </article>
-      <article>
+      <article class="project-card reveal tilt">
+        <div class="card-top"><span class="project-num">03</span><span class="card-arrow" aria-hidden="true">↗</span></div>
         <h3>agent-context-kit</h3>
-        <p>Agent 上下文预算工具包：Token 估算、9 字段结构化摘要、三级降级与大结果外置。</p>
-        <p class="tags">Python · Agent · Context Engineering</p>
-        <a href="https://github.com/FreeYJQ/agent-context-kit">查看仓库 →</a>
+        <p>Agent 上下文预算工具包：Token 估算、9 字段结构化摘要、三级降级与大结果外置，让长会话更可控。</p>
+        <div class="tags"><span>Agent</span><span>Context</span><span>Python</span></div>
+        <a class="card-link" href="https://github.com/FreeYJQ/agent-context-kit" target="_blank" rel="noopener">查看仓库 <span aria-hidden="true">→</span></a>
       </article>
     </div>
   </section>
 
-  <section id="skills">
-    <h2>能力标签</h2>
-    <p class="tags">Vue3 / React · Spring Boot · FastAPI · LogicFlow · SSE / WebSocket · Milvus · Redis Stream · Docker · Agent / RAG / MCP · 评测 / 可观测性</p>
+  <section id="stack" class="section">
+    <div class="section-head reveal">
+      <span class="section-index">03</span>
+      <div>
+        <p class="eyebrow">CAPABILITIES</p>
+        <h2>从模型到交付的完整链路</h2>
+      </div>
+    </div>
+    <div class="marquee reveal" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Agent</span><i>·</i><span>RAG</span><i>·</i><span>SSE</span><i>·</i><span>Vue3</span><i>·</i><span>React</span><i>·</i><span>FastAPI</span><i>·</i><span>Spring Boot</span><i>·</i><span>LogicFlow</span><i>·</i><span>Milvus</span><i>·</i><span>Redis Stream</span><i>·</i><span>Docker</span><i>·</i>
+        <span>Agent</span><i>·</i><span>RAG</span><i>·</i><span>SSE</span><i>·</i><span>Vue3</span><i>·</i><span>React</span><i>·</i><span>FastAPI</span><i>·</i><span>Spring Boot</span><i>·</i><span>LogicFlow</span><i>·</i><span>Milvus</span><i>·</i><span>Redis Stream</span><i>·</i><span>Docker</span><i>·</i>
+      </div>
+    </div>
+    <div class="capability-grid">
+      <article class="cap-card reveal tilt">
+        <span class="cap-icon">01</span>
+        <h3>Agent &amp; Context</h3>
+        <p>ReAct、Function Calling、按意图装配工具、9 字段结构化摘要、三级降级与大结果外置。</p>
+      </article>
+      <article class="cap-card reveal tilt">
+        <span class="cap-icon">02</span>
+        <h3>RAG &amp; Eval</h3>
+        <p>解析 → 分块 → 混合检索 → Rerank → 引用溯源；用 Recall@k / MRR / nDCG 建立评测闭环。</p>
+      </article>
+      <article class="cap-card reveal tilt">
+        <span class="cap-icon">03</span>
+        <h3>Streaming &amp; Frontend</h3>
+        <p>SSE 事件协议、Last-Event-ID 回放、中断传播；Vue 3 / React / LogicFlow 复杂交互。</p>
+      </article>
+      <article class="cap-card reveal tilt">
+        <span class="cap-icon">04</span>
+        <h3>Delivery &amp; FDE</h3>
+        <p>需求澄清、成功/保护指标、ADR、runbook、降级与回滚，把 Demo 变成可交付系统。</p>
+      </article>
+    </div>
   </section>
 
-  <section id="notes">
-    <h2>关于这些仓库</h2>
-    <p>以上均为个人原创的通用能力组件，不含任何公司或甲方业务代码、内网地址与密钥。设计目标是"可运行、可测试、可讲解"。</p>
-    <p class="muted">本站已配置 <code>FreeYJQ</code>，通过 GitHub Pages 从 <code>main</code> 分支根目录发布。</p>
+  <section id="about" class="section about reveal">
+    <div class="about-card">
+      <p class="eyebrow">ABOUT</p>
+      <h2>工程化落地，而不是 Demo 表演</h2>
+      <p>我做 AI 应用的方式：先把模糊需求改写成可验收问题，再设计数据流、权限边界、评测指标和降级路径。对生成代码保持 review，对线上问题保留 TraceID 和可复现步骤。</p>
+      <div class="about-links">
+        <a href="mailto:2945253298@qq.com">Email</a>
+        <a href="https://github.com/FreeYJQ" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://blog.csdn.net/u_59492455" target="_blank" rel="noopener">CSDN</a>
+        <a href="https://freeyjq.github.io/">Portfolio</a>
+      </div>
+    </div>
   </section>
+
+  <footer class="footer">
+    <span>© 2026 YaoJQ · Built with HTML / CSS / JS</span>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
 </main>
 </body>
 </html>
